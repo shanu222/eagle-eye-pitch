@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Eagle Eye × Resilience Technologies Labs — App development and gamification</title>
+<meta name="description" content="A proposal from Resilience Technologies Labs to CSI Bangkok: engineering games and mobile apps for the Eagle Eye platform, with five working prototypes." />
+<meta name="theme-color" content="#0d1b26" />
+<meta property="og:title" content="Eagle Eye × Resilience Technologies Labs" />
+<meta property="og:description" content="Five working prototypes: engineering games and mobile apps for Eagle Eye." />
+<meta property="og:image" content="img/intro-poster.jpg" />
+<link rel="preload" href="fonts/ArchivoBlack-Regular.ttf" as="font" type="font/ttf" crossorigin />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="Resilience Technologies Labs">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 26V12l11-6 11 6v14" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10 26V16m6 10V13m6 13V16" stroke="currentColor" stroke-width="2.4"/><path d="M2 29c2.5-2 4.5 2 7 0s4.5 2 7 0 4.5 2 7 0 4.5 2 7 0" fill="none" stroke="#f05a28" stroke-width="2"/></svg></span>
+      <span><b>Resilience Technologies Labs</b><small>Proposal for CSI Bangkok · Eagle Eye</small></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#why">Why</a><a href="#apps">Prototypes</a><a href="#plan">Plan</a><a href="#ask" class="pill">Choose a pilot</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow-line">Follow-up to our meeting of 23 December 2026</p>
+      <h1>Your app development and gamification team for Eagle Eye.</h1>
+      <p class="lede">You asked for one to three small, specific ideas, ideally as working demos. We built five. Two engineering games, two mobile apps for the Eagle Eye platform, and one game already live on Google Play.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#apps">See the prototypes</a>
+        <button class="btn ghost" data-video="intro" data-title="Introduction: RTL × Eagle Eye">Watch the 80-second intro</button>
+      </div>
+    </div>
+    <figure class="hero-video">
+      <video id="heroVid" src="media/intro-explainer.mp4" poster="img/intro-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+      <button class="unmute" id="unmute" aria-label="Play with sound"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2"/></svg>Play with sound</button>
+    </figure>
+  </div>
+  <div class="wrap facts">
+    <div><b>5</b><span>working prototypes, built at our cost</span></div>
+    <div><b>3B+</b><span>people reached by Google Play<sup><a href="#src1">1</a></sup></span></div>
+    <div><b>0</b><span>fake numbers: real records, real solvers</span></div>
+    <div><b>30–40 h</b><span>a week of team time we can commit</span></div>
+  </div>
+</section>
+
+<!-- WHAT WE HEARD -->
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>What we heard</h2>
+      <p class="sub">From our call with Dr. Naveed Anwar and Ashish.</p>
+    </div>
+    <ul class="checks">
+      <li><b>Start small.</b> Quick, low-risk work first, not a broad proposal. <em>→ Every prototype is small, finished and testable today.</em></li>
+      <li><b>Gamification first.</b> Challenges and mini-games for engineers. <em>→ Shake Table and Bridge Challenge, both built on real analysis.</em></li>
+      <li><b>Does it fit the roadmap?</b> <em>→ Each prototype links to a specific Eagle Eye tool: SDOF Dynamics, Truss 2D, GEAR.</em></li>
+      <li><b>Real capacity?</b> <em>→ A stated weekly commitment, one point of contact, weekly updates, and a paid pilot so you can judge us on delivery.</em></li>
+    </ul>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why" class="section">
+  <div class="wrap">
+    <h2>Why games and mobile apps help Eagle Eye</h2>
+    <p class="sub wide">Eagle Eye already has the hard part: trusted, professional engineering tools. What it doesn't have yet is a fun way in, or a presence on phones.</p>
+    <div class="gaps">
+      <article><span class="num">01</span><h3>No gamification yet</h3><p>Free Basic users need a reason to come back. Students and faculty respond to challenges, progress and certificates.</p></article>
+      <article><span class="num">02</span><h3>No mobile app yet</h3><p>Every product is web or desktop. Engineers check results on site, and students learn on their phones.</p></article>
+      <article><span class="num">03</span><h3>Axiom and Extensions are "coming soon"</h3><p>We build AI features into our own products and can support CSI's roadmap when it is ready.</p></article>
+    </div>
+
+    <div class="funnel-wrap">
+      <div class="funnel-copy">
+        <h3>Every game is a front door to CSI's real tools</h3>
+        <ul class="ticks">
+          <li><b>Discovery at scale.</b> Google Play reaches over 3 billion users<sup><a href="#src1">1</a></sup> and served more than 100 billion downloads in 2025<sup><a href="#src2">2</a></sup>. Games are the category people browse most.</li>
+          <li><b>Learn by playing, then use the real thing.</b> Each level ends with one tap into the matching Eagle Eye app, with the design already filled in.</li>
+          <li><b>A path to paid plans.</b> Player → free Basic account → 30-day Pro trial → subscriber. The game does the marketing.</li>
+          <li><b>Brand reach in fast-growing markets.</b> South Asia has one of the largest civil-engineering student populations in the world. We start with NUST in Pakistan.</li>
+        </ul>
+      </div>
+      <ol class="funnel" aria-label="User journey">
+        <li style="--w:100%"><b>Google Play</b><span>finds a free engineering game</span></li>
+        <li style="--w:86%"><b>Plays</b><span>builds, shakes, fails, learns</span></li>
+        <li style="--w:72%"><b>"Check it in Eagle Eye"</b><span>opens Truss 2D or SDOF Dynamics</span></li>
+        <li style="--w:58%"><b>Free Basic account</b><span>with a 30-day Pro trial</span></li>
+        <li style="--w:44%"><b>Pro subscriber</b><span>and Eagle Eye advocate</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- APPS -->
+<section id="apps" class="section dark">
+  <div class="wrap">
+    <h2>Five working prototypes</h2>
+    <p class="sub wide">In the order we suggest you try them. Every one is an Android app you can install now. Each phone is playing a real recording of the app.</p>
+    <p class="install-note">To install: download the APK on an Android phone, open it, and allow "install unknown apps" for your browser when asked. These are unsigned test builds; final versions would ship through Google Play.</p>
+
+    <article class="app" id="shake">
+      <div class="phone-col"><div class="phone"><video src="media/shake-screen.mp4" poster="img/shake-poster.jpg" muted loop playsinline preload="none" data-lazy></video></div></div>
+      <div class="app-copy">
+        <p class="tag"><span>01</span>Gamification · flagship</p>
+        <h3>Shake Table Challenge</h3>
+        <p class="one">Design a building. Hit it with a real earthquake. See if it stands.</p>
+        <ul class="ticks">
+          <li>Shaking from five recorded earthquakes: El Centro, Loma Prieta, Northridge, Kobe and Kocaeli.</li>
+          <li>Players choose the frame, bracing, dampers, base isolation or a tuned mass damper, each with a cost and a budget.</li>
+          <li>Nonlinear time-history analysis on the phone, with yielding, P-Delta and collapse.</li>
+          <li>Results read like a report: drift profile, performance levels, hysteresis loops and the response spectrum.</li>
+          <li>Ten missions plus a free lab. No sign-in needed.</li>
+        </ul>
+        <p class="fit"><b>Links to Eagle Eye:</b> SDOF Dynamics, Learning Hub, education packages.</p>
+        <div class="app-cta">
+          <a class="btn primary" href="apk/ShakeTable-Challenge.apk" download>Download APK <small>6.1 MB</small></a>
+          <button class="btn ghost-d" data-video="shake" data-title="Shake Table Challenge">Watch explainer</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="app flip" id="bridge">
+      <div class="phone-col"><div class="phone"><video src="media/bridge-screen.mp4" poster="img/bridge-poster.jpg" muted loop playsinline preload="none" data-lazy></video></div></div>
+      <div class="app-copy">
+        <p class="tag"><span>02</span>Gamification</p>
+        <h3>Bridge Challenge</h3>
+        <p class="one">Span the gap, send the truck across, and see which member gives first.</p>
+        <ul class="ticks">
+          <li>2D truss building with road, timber and steel, against cars, vans and heavy trucks.</li>
+          <li>A direct stiffness solver checks every member for tension and buckling.</li>
+          <li>When a bridge fails, the weakest member breaks first and the game explains why.</li>
+          <li>Stars for efficient designs teach weight, cost and utilisation.</li>
+        </ul>
+        <p class="fit"><b>Links to Eagle Eye:</b> one tap into GEAR Truss 2D Analysis and Steel Strut.</p>
+        <div class="app-cta">
+          <a class="btn primary" href="apk/Bridge-Challenge.apk" download>Download APK <small>6.8 MB</small></a>
+          <button class="btn ghost-d" data-video="bridge" data-title="Bridge Challenge">Watch explainer</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="app" id="pocket">
+      <div class="phone-col"><div class="phone"><video src="media/pocket-screen.mp4" poster="img/pocket-poster.jpg" muted loop playsinline preload="none" data-lazy></video></div></div>
+      <div class="app-copy">
+        <p class="tag"><span>03</span>Mobile app</p>
+        <h3>Eagle Eye Pocket</h3>
+        <p class="one">Structural checks on site, even offline.</p>
+        <ul class="ticks">
+          <li>Beam analysis with reactions, shear, moment and deflection diagrams.</li>
+          <li>Steel and RC checks to AISC 360-16, ACI 318-19 and ASCE 7-16, with every step shown.</li>
+          <li>SDOF dynamics, section properties, load combinations and a unit converter.</li>
+          <li>Saved calculations and shareable reports.</li>
+        </ul>
+        <p class="fit"><b>Links to Eagle Eye:</b> a mobile companion to GEAR. Check on site, then open the full app at the desk.</p>
+        <div class="app-cta">
+          <a class="btn primary" href="apk/EagleEye-Pocket.apk" download>Download APK <small>6.7 MB</small></a>
+          <button class="btn ghost-d" data-video="pocket" data-title="Eagle Eye Pocket">Watch explainer</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="app flip" id="eagle">
+      <div class="phone-col"><div class="phone"><video src="media/eagle-screen.mp4" poster="img/eagle-poster.jpg" muted loop playsinline preload="none" data-lazy></video></div></div>
+      <div class="app-copy">
+        <p class="tag"><span>04</span>Mobile app · concept</p>
+        <h3>Eagle Eye Mobile</h3>
+        <p class="one">What an official Eagle Eye app could look like.</p>
+        <ul class="ticks">
+          <li>Products, apps, learning and community in one place.</li>
+          <li>Designed for sign-in with the same Eagle Eye account and plan.</li>
+          <li>Gives Eagle Eye a presence on Google Play and, later, the App Store.</li>
+          <li>Built only with CSI's approval, branding and API access. Published under CSI's account.</li>
+        </ul>
+        <p class="fit"><b>Links to Eagle Eye:</b> the whole platform, plus Prism model viewing on the go.</p>
+        <div class="app-cta">
+          <a class="btn primary" href="apk/EagleEye-Mobile.apk" download>Download APK <small>6.8 MB</small></a>
+          <button class="btn ghost-d" data-video="eagle" data-title="Eagle Eye Mobile">Watch explainer</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="app" id="truss">
+      <div class="phone-col"><div class="phone"><video src="media/truss-screen.mp4" poster="img/truss-poster.jpg" muted loop playsinline preload="none" data-lazy></video></div></div>
+      <div class="app-copy">
+        <p class="tag"><span>05</span>Proof · live on Google Play</p>
+        <h3>TrussLab</h3>
+        <p class="one">Real engineering. Real collapse. Already published.</p>
+        <ul class="ticks">
+          <li>A truss-bridge game running a direct stiffness engine.</li>
+          <li>Levels, calculation challenges, leaderboards and achievements. Works offline.</li>
+          <li>Published and maintained by RTL on Google Play under our organisation account.</li>
+          <li>Shows we can take an app from idea to store listing to updates.</li>
+        </ul>
+        <p class="fit"><b>For Eagle Eye:</b> its engine is the base of Bridge Challenge, and can be licensed or adapted.</p>
+        <div class="app-cta">
+          <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.resiliencetechlabs.trusslab" target="_blank" rel="noopener">Get it on Google Play</a>
+          <button class="btn ghost-d" data-video="truss" data-title="TrussLab">Watch explainer</button>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section id="plan" class="section">
+  <div class="wrap">
+    <h2>How we would work together</h2>
+    <p class="sub wide">One step at a time. Each phase ends with something you can see, and a decision. CSI never commits to more than it has already seen.</p>
+    <ol class="phases">
+      <li class="done">
+        <p class="ph">Phase 1 · Done</p>
+        <h3>Demos</h3>
+        <p>Five prototypes built at our cost, shared here.</p>
+        <p class="out"><b>Decision:</b> which idea to pilot</p>
+      </li>
+      <li>
+        <p class="ph">Phase 2 · 4–6 weeks</p>
+        <h3>Paid pilot</h3>
+        <ul><li>One chosen app to production quality</li><li>Eagle Eye branding, deep links into GEAR</li><li>Published under CSI's account</li></ul>
+        <p class="out"><b>Decision:</b> continue, expand or stop</p>
+      </li>
+      <li>
+        <p class="ph">Phase 3 · next 3–6 months</p>
+        <h3>Mobile and games line-up</h3>
+        <ul><li>Android first, then iOS from the same code</li><li>More mini-games on GEAR tools</li><li>Eagle Eye account sign-in</li></ul>
+        <p class="out"><b>Decision:</b> roadmap and retainer</p>
+      </li>
+      <li>
+        <p class="ph">Phase 4 · long term</p>
+        <h3>Partnership</h3>
+        <ul><li>Challenges layer: XP, leaderboards, certificates, class mode</li><li>AI assistant from CSI manuals; Axiom support</li><li>University programme, starting in Pakistan</li></ul>
+        <p class="out"><b>Then:</b> an MOU, once the pilot has proved itself</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- OWNERSHIP -->
+<section class="section soft">
+  <div class="wrap">
+    <h2>Publishing and ownership</h2>
+    <p class="sub wide">The apps are CSI's. We are the developer. CSI chooses how they are published.</p>
+    <div class="opts">
+      <article class="rec">
+        <p class="badge">Recommended</p>
+        <h3>Option A: CSI's own developer account</h3>
+        <ul class="ticks"><li>Apps listed under CSI's name on Google Play and the App Store.</li><li>CSI adds RTL as a developer with limited access, and can remove it at any time.</li><li>Users, data, reviews and revenue stay with CSI.</li></ul>
+      </article>
+      <article>
+        <h3>Option B: start on RTL's organisation account</h3>
+        <ul class="ticks"><li>Fastest start: our verified organisation account is ready today.</li><li>CSI's name, branding and all rights, agreed in writing.</li><li>Moved to CSI's account on request, using Google Play's app transfer.</li></ul>
+      </article>
+    </div>
+    <ul class="terms">
+      <li><b>IP:</b> work made specifically for Eagle Eye belongs to CSI once paid for. RTL keeps its existing engines, such as TrussLab, and licenses them where used.</li>
+      <li><b>Branding:</b> no CSI names or logos are used publicly without CSI's approval. CSI chooses app names.</li>
+      <li><b>Confidentiality:</b> a mutual NDA before any code, API or data is shared.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section">
+  <div class="wrap two">
+    <div>
+      <h2>Who we are</h2>
+      <p class="sub">Resilience Technologies Labs (SMC-Private) Limited, Islamabad. Registered with SECP and PSEB, with a D-U-N-S number and a verified Google Play organisation account.</p>
+    </div>
+    <div>
+      <ul class="ticks">
+        <li><b>Founder-led by an engineer.</b> Shahnawaz, CEO, is a civil engineer (NUST, structures) who builds full-stack and AI software, including disaster-resilience apps used in government work.</li>
+        <li><b>Engineering-first team.</b> Developers, a structural engineer for technical review, and design and video support.</li>
+        <li><b>A shipping track record.</b> More than a dozen apps and web platforms built and published, from education (NET360) to games (TrussLab) to AI tools.</li>
+        <li><b>Clear commitment.</b> 30–40 hours a week of team time, one point of contact, weekly progress updates and demos.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ASK -->
+<section id="ask" class="section dark ask">
+  <div class="wrap">
+    <h2>Which one should we pilot?</h2>
+    <p class="sub wide">Pick one. We will return a short scope, timeline and fixed price within a week.</p>
+    <div class="picks">
+      <a href="#shake"><span>01</span>Shake Table Challenge</a>
+      <a href="#bridge"><span>02</span>Bridge Challenge</a>
+      <a href="#pocket"><span>03</span>Eagle Eye Pocket</a>
+      <a href="#eagle"><span>04</span>Eagle Eye Mobile</a>
+      <a href="#plan"><span>+</span>Your own idea</a>
+    </div>
+    <div class="contact">
+      <div><small>Contact</small><b>Shahnawaz, Founder &amp; CEO</b></div>
+      <a href="mailto:shahnawaz@sustainablesolution360.com">shahnawaz@sustainablesolution360.com</a>
+      <a href="https://wa.me/923403318127" target="_blank" rel="noopener">WhatsApp +92 340 3318127</a>
+      <a href="https://www.sustainablesolution360.com" target="_blank" rel="noopener">sustainablesolution360.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Prototypes are concepts prepared by Resilience Technologies Labs for discussion with CSI Bangkok. They are not official CSI products. Eagle Eye, ETABS, SAP2000 and related names are trademarks of their owners and are used here only to describe compatibility.</p>
+    <p id="src1">1. Google, "Notes from Google Play", 2026: over 3 billion users. developer.android.com/blog</p>
+    <p id="src2">2. Business of Apps estimate, cited by Axis Intelligence, 2026: over 100 billion Google Play downloads in 2025.</p>
+    <p>Earthquake records: PEER NGA strong-motion database.</p>
+  </div>
+</footer>
+
+<dialog id="vdlg" aria-label="Explainer video">
+  <div class="dlg-head"><b id="vtitle"></b><button id="vclose" aria-label="Close">✕</button></div>
+  <video id="vplayer" controls playsinline></video>
+</dialog>
+
+<script src="main.js" defer></script>
+</body>
+</html>
