@@ -162,3 +162,8 @@ dialog video { width: 100%; display: block; aspect-ratio: 16/9; background: #000
 .proposal-card small { display: block; font-size: 13px; color: #c3d1dc; }
 .hdr-prop { font-size: 13px; font-weight: 700; color: var(--orange); border: 1px solid rgba(240,90,40,.6); padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
 @media (max-width: 760px) { .hdr-prop { display: none; } .proposal-card { align-items: flex-start; } }
+
+.potential { display: flex; gap: 16px; align-items: center; background: #fff; border-left: 5px solid var(--orange); border-radius: 14px; padding: 16px 18px; margin-bottom: 24px; box-shadow: 0 12px 30px -22px rgba(16,32,44,.35); }
+.potential b { font-family: var(--head); font-weight: 400; font-size: 40px; color: var(--orange); line-height: 1; flex: none; }
+.potential span { color: var(--ink-2); font-size: 15px; }
+.potential em { font-style: normal; font-weight: 700; color: var(--ink); }
