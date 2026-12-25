@@ -169,3 +169,8 @@ dialog video { width: 100%; display: block; aspect-ratio: 16/9; background: #000
 .potential em { font-style: normal; font-weight: 700; color: var(--ink); }
 
 .proposal-card .thanks { margin-top: 4px; font-style: italic; color: #9fb3c3; }
+
+.platform { display: flex; gap: 14px; align-items: flex-start; margin-top: 22px; background: rgba(60,203,151,.1); border: 1px solid rgba(60,203,151,.45); border-radius: 16px; padding: 16px 18px; max-width: 880px; }
+.platform p { color: #d6e3ea; font-size: 15.5px; }
+.platform b { color: #fff; }
+.pf-ic { color: var(--mint); flex: none; margin-top: 2px; }
